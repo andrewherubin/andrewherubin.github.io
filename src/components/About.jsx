@@ -3,8 +3,8 @@ function About() {
     <section id="about">
       <h2>About</h2>
       <p>
-        I’m a software engineer with experience building 
-        full-stack applications and cloud-native services.
+        I'm a software engineer with experience building full-stack
+        applications and cloud-native services.
       </p>
       <div className="about-subsection">
         <h3>Education</h3>

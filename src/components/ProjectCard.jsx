@@ -5,7 +5,7 @@ function ProjectCard({ title, description, link }) {
       <p>{description}</p>
       {link && (
         <a href={link} target="_blank" rel="noopener noreferrer">
-          View Project
+          Visit page
         </a>
       )}
     </div>
