@@ -1,31 +1,26 @@
-# Personal Website – Andrew Herubin
+# Project Hub
 
-This repository contains the source code for my personal website, built with **React** and **Vite**, and deployed using **GitHub Pages**.
+Source for a simple GitHub Pages site that acts as a central hub for projects and demos.
 
-The site serves as a portfolio to showcase my background, skills, projects, and contact information.
+**Live site:** https://andrewherubin.github.io/
 
-🔗 **Live Site:** https://andrewherubin.github.io/
+## Stack
 
----
+- React
+- Vite
+- GitHub Pages
 
-## 🚀 Tech Stack
+## Development
 
-- **React** – Component-based UI
-- **Vite** – Fast development and build tooling
-- **CSS** – Custom responsive styling
-- **GitHub Pages** – Static site hosting
+```bash
+npm install
+npm run dev
+```
 
----
+## Build
 
-## ✨ Features
+```bash
+npm run build
+```
 
-- Responsive layout for desktop and mobile
-- Hero section
-- About section with:
-  - Professional summary
-  - Education & certifications
-  - Downloadable resume
-- Projects section with expandable project cards
-- Contact section with links to GitHub, LinkedIn, and email
-- Smooth scrolling navigation
-- Fully static deployment (no backend required)
+The production build is output to `dist/`.

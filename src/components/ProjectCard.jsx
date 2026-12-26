@@ -1,14 +1,30 @@
-function ProjectCard({ title, description, link }) {
+function ProjectCard({ title, description, page, repo, tags = [] }) {
   return (
-    <div className="project-card">
-      <h3>{title}</h3>
+    <article className="project-card">
+      <div className="project-card-top">
+        <h3>{title}</h3>
+        {tags.length > 0 && (
+          <div className="tags">
+            {tags.map((tag) => (
+              <span className="tag" key={tag}>{tag}</span>
+            ))}
+          </div>
+        )}
+      </div>
       <p>{description}</p>
-      {link && (
-        <a href={link} target="_blank" rel="noopener noreferrer">
-          Visit page
-        </a>
-      )}
-    </div>
+      <div className="project-links">
+        {page && (
+          <a href={page} target="_blank" rel="noopener noreferrer" className="project-link primary-link">
+            Open project page
+          </a>
+        )}
+        {repo && (
+          <a href={repo} target="_blank" rel="noopener noreferrer" className="project-link">
+            Source
+          </a>
+        )}
+      </div>
+    </article>
   );
 }
 

@@ -1,8 +1,9 @@
 function Hero() {
   return (
     <section id="hero">
-      <h1>Andrew Herubin</h1>
-      <p className="tagline">Software Engineer | Full-Stack Developer | Cloud Enthusiast</p>
+      <p className="eyebrow">Project Hub</p>
+      <h1>Projects</h1>
+      <p className="tagline">A central place to browse projects, demos, and source repositories.</p>
     </section>
   );
 }

@@ -1,34 +1,44 @@
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1f2430;
+  --muted: #5a6270;
+  --line: #e2e5ea;
+  --accent: #0969da;
+  --accent-soft: #eef5ff;
+}
+
+* { box-sizing: border-box; }
+
 body {
   margin: 0;
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  max-width: 44rem;
-  margin: 0 auto;
-  padding: 2rem 1rem;
-  color: #1f2430;
-  background: #f7f7f9;
+  color: var(--text);
+  background: var(--bg);
   line-height: 1.6;
 }
 
-section,
-.project-card {
-  background: #ffffff;
-  border: 1px solid #e2e4ea;
-  border-radius: 10px;
-  padding: 1.25rem 1.5rem;
-  margin-top: 1.5rem;
+#root {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 20px 48px;
 }
 
-h2 {
-  margin-top: 0;
-  font-size: 1.25rem;
+a { color: var(--accent); }
+a:hover { text-decoration: underline; }
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 0 24px;
 }
 
-a {
-  color: #0969da;
-}
-
-a:hover {
-  text-decoration: underline;
+.nav-brand {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text);
 }
 
 .navbar ul {
@@ -36,53 +46,160 @@ a:hover {
   gap: 1rem;
   list-style: none;
   padding: 0;
-  margin: 0 0 1rem 0;
+  margin: 0;
 }
 
 .navbar a {
-  color: #1f2430;
+  color: var(--muted);
   text-decoration: none;
+  font-size: 0.95rem;
 }
 
 .navbar a:hover {
-  color: #1f6feb;
-  text-decoration: underline;
+  color: var(--accent);
+}
+
+section {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 28px;
+  margin-top: 20px;
+}
+
+#hero {
+  padding: 36px 32px;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 6px 10px;
+  border-radius: 999px;
 }
 
 #hero h1 {
   margin: 0;
-  font-size: 2rem;
+  font-size: 2.2rem;
+  line-height: 1.2;
 }
 
 .tagline {
-  margin: 0.25rem 0 0;
-  color: #5a6270;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  max-width: 700px;
 }
 
-.about-subsection {
-  margin-top: 1rem;
+.section-header {
+  margin-bottom: 20px;
 }
 
-.about-subsection h3 {
-  margin-top: 0;
+.section-header h2 {
+  margin: 0;
+  font-size: 1.35rem;
+}
+
+.section-lead {
+  margin: 6px 0 0;
+  color: var(--muted);
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.project-card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px;
+  background: #fbfcfd;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.project-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.project-card h3 {
+  margin: 0;
   font-size: 1.1rem;
 }
 
-.about-subsection ul {
-  list-style: none;
-  padding-left: 0;
+.project-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+  flex: 1;
 }
 
-.about-subsection li {
-  margin-bottom: 0.25rem;
+.tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
 }
 
-.resume-button {
-  display: inline-block;
-  margin-top: 0.75rem;
-  padding: 0.5rem 1rem;
-  background: #1f6feb;
-  color: #ffffff;
+.tag {
+  font-size: 11px;
+  font-weight: 600;
+  color: #445063;
+  background: #eef1f5;
+  border: 1px solid #e3e7ee;
+  padding: 3px 8px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.project-links {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.project-link {
+  font-size: 0.92rem;
+  font-weight: 600;
   text-decoration: none;
-  border-radius: 6px;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
+.primary-link {
+  color: var(--accent);
+}
+
+.site-footer {
+  margin-top: 24px;
+  padding: 8px 4px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.site-footer p { margin: 0; }
+
+@media (max-width: 640px) {
+  #root { padding: 20px 14px 36px; }
+  section { padding: 22px; }
+  #hero { padding: 28px 22px; }
+  #hero h1 { font-size: 1.8rem; }
+  .project-card-top { flex-direction: column; }
+  .tags { justify-content: flex-start; }
 }
